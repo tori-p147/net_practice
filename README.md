@@ -13,6 +13,11 @@ Understand basic knowledge about TCP/IP addressing works, including concepts suc
 You should extract archive *net_practice.1.9.tgz* from page.
 
 ```
+tar -tzf net_practice.1.9.tgz
+```
+And change authority
+
+```
 cd net_practice
 chmod 777 run.sh
 run.sh
@@ -22,4 +27,13 @@ Start with evaluation mode
 
 ## Resources
 
-1. Author: みやたひろし Title: 仕組み動作からみてわかる TCP/IP
+During this project I studied:
+
+* 仕組み動作からみてわかる TCP/IP by みやたひろし
+* OSI model (Data Link an Network layers)
+* Logical and phisical addressing
+* IPv4 subnetting and subnet masks
+* Default gateways
+* Routing
+* Switch operation
+* Broadcast, Unicast, Private IPs, Loopback
